@@ -18,4 +18,15 @@ The main parts of the project are Aruidno UNO and PIR motion sensor. "Arduino is
 
 ![Arduino](https://cdn.sparkfun.com//assets/parts/6/3/4/3/11021-01c.jpg)
 
-As for the PIR motion sensor (passive infrared motion sensor), it was used to detect the infrared radiant. 
+As for the PIR motion sensor (passive infrared motion sensor), it was used to detect the infrared radiant. There is a Len on the top of the sensor in order to both protect the sensor and extent the scope of the detecting area. Basically, the PIR motion sensor measures infrared light from objects in its field of view.
+
+So, it can detect motion based on changes in infrared light in the environment. It is ideal to detect if a human has moved in or out of the sensor range.
+
+![PIR](https://cdn-learn.adafruit.com/guides/images/000/000/030/medium800/pirsensor.jpg?1448300914)
+
+The other components include the LED (to show the detection status of PIR), the buzzer(depends on where the PIR motion sensor used, it can raise the alarm or play the music for "welcome"), and the other dupont cable and bread board.
+
+![Buzzer](http://shallowsky.com/arduino/class/buzzer.jpg)     
+![LED](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXIzNm8Qap6vzdtvmzIc9K0J7VdCRZBGhKO_zxdeeFwJlAgBx8)
+
+
