@@ -30,3 +30,26 @@ The other components include the LED (to show the detection status of PIR), the 
 ![LED](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXIzNm8Qap6vzdtvmzIc9K0J7VdCRZBGhKO_zxdeeFwJlAgBx8)
 
 
+## The Introduction of PIR Motion Sensor & How PIR Motion Sensor Works
+PIR Motion Sensor (Passive Infrared Sensor): A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view.
+
+All objects with a temperature above absolute zero emit heat energy in the form of radiation.
+
+The term passive in this instance refers to the fact that PIR devices do not generate or radiate any energy for detection purposes. They work entirely by detecting the energy given off by other objects. PIR sensors don't detect or measure
+ "heat"; instead they detect the infrared radiation emitted or 
+reflected from an object. 
+
+PIR Motion Sensor (Passive Infrared Sensor): A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view.
+
+All objects with a temperature above absolute zero emit heat energy in the form of radiation.
+
+The term passive in this instance refers to the fact that PIR devices do not generate or radiate any energy for detection purposes. They work entirely by detecting the energy given off by other objects. PIR sensors don't detect or measure
+ "heat"; instead they detect the infrared radiation emitted or 
+reflected from an object. 
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/035/647/original/proximity_pir-diagram.png?1473477850) [2]
+
+## The Practical Application 
+The system can be used in several ways. For examples, the system can be used as alarm in garden or personal house to detect any thieves or intruder. Also, the system can be used on auto-door or the facade of a shop so that it can automatically response to the costumers. In general, this system has a widespread use in our daily life.
+
+![](http://www.energysavingsensors.com/pic/passive-infrared-detector.jpg) 
