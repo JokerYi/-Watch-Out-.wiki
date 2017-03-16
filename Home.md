@@ -44,12 +44,21 @@ PIR Motion Sensor (Passive Infrared Sensor): A passive infrared sensor (PIR se
 All objects with a temperature above absolute zero emit heat energy in the form of radiation.
 
 The term passive in this instance refers to the fact that PIR devices do not generate or radiate any energy for detection purposes. They work entirely by detecting the energy given off by other objects. PIR sensors don't detect or measure
- "heat"; instead they detect the infrared radiation emitted or 
-reflected from an object. 
+ "heat"; instead they detect the infrared radiation emitted or reflected from an object. 
 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/035/647/original/proximity_pir-diagram.png?1473477850) [2]
 
 ## The Practical Application 
 The system can be used in several ways. For examples, the system can be used as alarm in garden or personal house to detect any thieves or intruder. Also, the system can be used on auto-door or the facade of a shop so that it can automatically response to the costumers. In general, this system has a widespread use in our daily life.
 
-![](http://www.energysavingsensors.com/pic/passive-infrared-detector.jpg) 
+![](http://www.energysavingsensors.com/pic/passive-infrared-detector.jpg) [3]
+
+## The Challenge of The Design
+The problem I need to consider and pay attention to is that the PIR motion sensor is kind of unstable and it can be affected easily by the surrounding environment. The air agitation or any objects that have the similar infrared radiant with human's infrared radiant will cause the sensor misinformed. Let's why the PIR motion sensor are always put 2 meter above the ground, or on the ceiling of building.
+
+## Work Cited
+[1]https://en.wikipedia.org/wiki/Arduino
+
+[2]https://cdn-learn.adafruit.com/assets/assets/000/035/647/original/proximity_pir-diagram.png?1473477850
+
+[3]http://www.energysavingsensors.com/pic/passive-infrared-detector.jpg
